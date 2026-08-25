@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎀 Livrinhos & Encantos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <header>
+        <nav>
+
+            <div class="logo">
+                🎀 Livrinhos & Encantos
+            </div>
+
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#livro">Livros</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#perguntas">Indicações</a></li>
+            </ul>
+
+            <button id="temaBtn">🌙</button>
+
+        </nav>
+    </header>
+
+
+    <!-- INÍCIO -->
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="decoracao flor1">🌸</div>
+            <div class="decoracao flor2">🌷</div>
+            <div class="decoracao estrela">✨</div>
+            <div class="decoracao coracao">💗</div>
+
+            <div class="hero-content">
+
+                <div class="livro-grande">
+                    📖
+                </div>
+
+                <h1>
+                    Livrinhos & Encantos
+                </h1>
+
+                <p>
+                    Entre em um mundo mágico de histórias,
+                    aventuras, personagens e muita imaginação! 🌸
+                </p>
+
+                <a href="#categorias" class="btn">
+                    📚 Explorar biblioteca
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+
+        <section id="categorias">
+
+            <div class="titulo">
+
+                <h2>🌷 Categorias de livros</h2>
+
+                <p>
+                    Escolha seu universo favorito!
+                </p>
+
+            </div>
+
+            <div class="categorias">
+
+                <div class="categoria">
+                    <div class="icone">🧚‍♀️</div>
+                    <h3>Fantasia</h3>
+                    <p>
+                        Magia, fadas, dragões e mundos encantados.
+                    </p>
+                </div>
+
+                <div class="categoria">
+                    <div class="icone">💕</div>
+                    <h3>Romance</h3>
+                    <p>
+                        Histórias de amor, amizade e sentimentos.
+                    </p>
+                </div>
+
+                <div class="categoria">
+                    <div class="icone">🗺️</div>
+                    <h3>Aventura</h3>
+                    <p>
+                        Viagens, descobertas e grandes desafios.
+                    </p>
+                </div>
+
+                <div class="categoria">
+                    <div class="icone">🔎</div>
+                    <h3>Mistério</h3>
+                    <p>
+                        Pistas, segredos e enigmas.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LIVRO INTERATIVO -->
+
+        <section id="livro">
+
+            <div class="titulo">
+
+                <h2>✨ Descubra um livro</h2>
+
+                <p>
+                    Clique no livrinho para descobrir outra história.
+                </p>
+
+            </div>
+
+            <div class="livro-area">
+
+                <div class="livro">
+
+                    <div id="livroEmoji" class="livro-emoji">
+                        📕
+                    </div>
+
+                </div>
+
+                <div class="informacao">
+
+                    <h3 id="tituloLivro">
+                        O Jardim Secreto
+                    </h3>
+
+                    <p id="descricaoLivro">
+                        Uma história encantadora sobre amizade,
+                        descobertas e um jardim cheio de mistérios.
+                    </p>
+
+                    <button class="btn" id="proximoLivro">
+                        🎀 Próximo livro
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FRASE -->
+
+        <section>
+
+            <div class="frase">
+
+                <h2>💌 Frase do dia</h2>
+
+                <p id="fraseTexto">
+                    "Um livro é uma porta para outro mundo."
+                </p>
+
+                <button class="btn" id="novaFrase">
+                    🌸 Outra frase
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ -->
+
+        <section id="quiz">
+
+            <div class="titulo">
+
+                <h2>🧠 Quiz dos livros</h2>
+
+                <p>
+                    Teste seus conhecimentos!
+                </p>
+
+            </div>
+
+            <div class="quiz">
+
+                <div class="pergunta">
+
+                    <h3>
+                        1. Qual desses é um gênero literário?
+                    </h3>
+
+                    <button class="opcao">
+                        A) Fantasia
+                    </button>
+
+                    <button class="opcao">
+                        B) Futebol
+                    </button>
+
+                    <button class="opcao" data-correta="true">
+                        C) Todas as anteriores
+                    </button>
+
+                    <button class="opcao">
+                        D) Nenhuma
+                    </button>
+
+                </div>
+
+
+                <div class="pergunta">
+
+                    <h3>
+                        2. Qual gênero costuma ter magia?
+                    </h3>
+
+                    <button class="opcao" data-correta="true">
+                        A) Fantasia
+                    </button>
+
+                    <button class="opcao">
+                        B) Biografia
+                    </button>
+
+                    <button class="opcao">
+                        C) Jornal
+                    </button>
+
+                    <button class="opcao">
+                        D) Manual
+                    </button>
+
+                </div>
+
+
+                <div class="pergunta">
+
+                    <h3>
+                        3. O que a leitura pode estimular?
+                    </h3>
+
+                    <button class="opcao">
+                        A) Imaginação
+                    </button>
+
+                    <button class="opcao">
+                        B) Criatividade
+                    </button>
+
+                    <button class="opcao">
+                        C) Vocabulário
+                    </button>
+
+                    <button class="opcao" data-correta="true">
+                        D) Todas as anteriores
+                    </button>
+
+                </div>
+
+
+                <button class="btn" id="resultadoBtn">
+                    🏆 Ver resultado
+                </button>
+
+                <div id="resultado"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INDICAÇÃO -->
+
+        <section id="perguntas">
+
+            <div class="pergunte">
+
+                <h2>💌 Indique um livro!</h2>
+
+                <p>
+                    Qual livro você gostaria de recomendar?
+                </p>
+
+                <textarea
+                    id="campoLivro"
+                    placeholder="Escreva o nome do livro aqui..."
+                ></textarea>
+
+                <br>
+
+                <button class="btn" id="enviarLivro">
+                    💗 Enviar indicação
+                </button>
+
+                <div id="resposta"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <p>
+            📚 <strong>Livrinhos & Encantos</strong>
+        </p>
+
+        <p>
+            Feito com carinho para quem ama ler. 🌸
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
